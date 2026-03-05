@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Da CHEF | A Complete Family Restaurant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+         
+  <div class="brand">Da <span>CHEF</span></div>
+  
+  <div class="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <nav>
+      <ul>
+        <li><a href="index.html" style="color: var(--primary-color);">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="#" class="btn-outline book-btn">Book a Table</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content reveal">
+      <div class="badge">Established in 2018</div>
+      <h1>Da <span>CHEF</span></h1>
+      <p class="tagline">A Complete Family Restaurant</p>
+      <div class="cuisines">
+        <span>Indian</span> <span>Chinese</span> <span>Tandoor</span> <span>Biryani</span>
+      </div>
+      <button class="btn-glow book-btn">Reserve Your Table Now</button>
+    </div>
+  </section>
+
+  <section id="featured">
+    <h2 class="section-title reveal">Featured Dishes</h2>
+    <div class="grid reveal">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?auto=format&fit=crop&w=600&q=80" alt="Biryani">
+        <div class="card-body">
+          <h3>Chicken Special Biryani</h3>
+          <p>Aromatic basmati rice cooked with tender chicken and secret spices.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1628294895950-9805252327bc?auto=format&fit=crop&w=600&q=80" alt="Tandoor">
+        <div class="card-body">
+          <h3>Chicken Tandoor</h3>
+          <p>Classic smoky perfection roasted in a traditional clay oven.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80" alt="Chinese">
+        <div class="card-body">
+          <h3>Paneer Butter Masala</h3>
+          <p>Rich and creamy tomato gravy with fresh paneer cubes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Da CHEF - Patna City. All Rights Reserved.</p>
+  </footer>
+
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal-content" id="bookingModal">
+      <span class="close-btn">&times;</span>
+      <h2>Book a Table</h2>
+      <p style="margin: 20px 0; color: var(--text-muted);">To book a table, please contact us at webworld5590@gmail.com or call us at 9835493782. We will confirm your reservation shortly.</p>
+      <div class="modal-actions">
+        <a href="tel:9835493782" class="btn-glow">Call Now</a>
+        <a href="mailto:webworld5590@gmail.com" class="btn-outline">Send Email</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
